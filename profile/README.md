@@ -45,11 +45,10 @@ I post **weekly devlogs** covering architecture decisions, what broke, and what 
 
 | Where | What | Audience |
 |---|---|---|
-| [YouTube](https://www.youtube.com/@Tianshu-AI) | Long-form videos (EN) | International |
+| [YouTube](https://youtu.be/Xw7c3JrlUVo) | Long-form videos (EN) | International |
 | [bilibili](https://space.bilibili.com/3707000053565696) | 长视频（中文） | 国内 |
-| [X](https://x.com/tianshuAIdev) | Build-in-public threads (EN) | International |
-| [dev.to](https://dev.to/tianshu_ai) | Technical deep-dives (EN) | Engineers |
-| [Reddit](https://www.reddit.com/user/tianshu-ai) | Show & tell (r/LocalLLaMA, r/SideProject) | Self-hosters |
+| [X](https://x.com/tianshuAIdev/status/2061823809666388134?s=20) | Build-in-public threads (EN) | International |
+| [dev.to](https://dev.to/tianshu_ai/three-things-ai-agents-keep-getting-wrong-and-why-im-rebuilding-the-platform-from-scratch-42p6) | Technical deep-dives (EN) | Engineers |
 
 ## Get involved
 
