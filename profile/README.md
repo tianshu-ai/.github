@@ -46,7 +46,7 @@ I post **weekly devlogs** covering architecture decisions, what broke, and what 
 | Where | What | Audience |
 |---|---|---|
 | [YouTube](https://youtu.be/Xw7c3JrlUVo) | Long-form videos (EN) | International |
-| [bilibili](https://space.bilibili.com/3707000053565696) | 长视频（中文） | 国内 |
+| [bilibili](https://www.bilibili.com/video/BV1yxV669Ejw/?share_source=copy_web&vd_source=312695b8d6338801c1b4adada92408e9) | 长视频（中文） | 国内 |
 | [X](https://x.com/tianshuAIdev/status/2061823809666388134?s=20) | Build-in-public threads (EN) | International |
 | [dev.to](https://dev.to/tianshu_ai/three-things-ai-agents-keep-getting-wrong-and-why-im-rebuilding-the-platform-from-scratch-42p6) | Technical deep-dives (EN) | Engineers |
 
